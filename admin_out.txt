@@ -1,0 +1,130 @@
+<p>&nbsp;</p>
+
+<table border="1" cellspacing="0">
+	<tbody>
+		<tr>
+			<td style="vertical-align:top; width:273.85pt">
+			<p><strong>Kartu Keluarga Baru</strong></p>
+
+			<ol>
+				<li>Surat Pengantar RT</li>
+				<li>KK asli sebelum, dari masing-masing pihak</li>
+				<li>Buku Nikah Orang Tua</li>
+				<li>Buku Nikah Pemohon</li>
+			</ol>
+
+			<p>&nbsp;</p>
+
+			<p><strong>Penambahan Anggota Keluarga</strong></p>
+
+			<ol>
+				<li>Surat Pengantar RT</li>
+				<li>KK asli</li>
+				<li>Akta kelahiran anggota baru</li>
+				<li>Buku Nikah Orang Tua</li>
+				<li>KTP Orang Tua</li>
+			</ol>
+
+			<p>&nbsp;</p>
+
+			<p><strong>Perubahan Kartu Keluarga </strong></p>
+
+			<ol>
+				<li>Surat Pengantar RT</li>
+				<li>KK asli</li>
+				<li>Surat Pernyataan bermaterai 10.000</li>
+				<li>Dasar perubahan (Akta atau Ijazah)</li>
+			</ol>
+
+			<p>&nbsp;</p>
+
+			<p><strong>Pembuatan/ Pembaruan e-KTP </strong></p>
+
+			<ol>
+				<li>Surat Pengantar RT</li>
+				<li>KK asli</li>
+				<li>KTP asli lama (jika pembaruan)</li>
+			</ol>
+
+			<p>&nbsp;</p>
+			</td>
+			<td style="vertical-align:top; width:273.9pt">
+			<p><strong>Surat Keterangan Pindah (Keluar)</strong></p>
+
+			<ol>
+				<li>Surat Pengantar RT</li>
+				<li>KK dan KTP Asli</li>
+				<li>Buku Nikah</li>
+			</ol>
+
+			<p>&nbsp;</p>
+
+			<p>&nbsp;</p>
+
+			<p><strong>Surat Keterangan Pindah (Datang)</strong></p>
+
+			<ol>
+				<li>Surat Pengantar RT</li>
+				<li>Surat Keterangan Pindah dari Daerah asal</li>
+			</ol>
+
+			<p>&nbsp;</p>
+
+			<p>&nbsp;</p>
+
+			<p>&nbsp;</p>
+
+			<p><strong>Akta Kelahiran </strong></p>
+
+			<ol>
+				<li>Surat Pengantar RT</li>
+				<li>Surat Keterangan Kelahiran Asli (dari RS, Bidan, Dokter/ Penolong Kelahiran)</li>
+				<li>Buku Nikah yang dilegalisir</li>
+				<li>KK asli</li>
+				<li>KTP Orang Tua</li>
+				<li>KTP dua orang saksi</li>
+			</ol>
+
+			<p>*<em>jika laporan kelahiran disampaikan lebih dari 60 hari, maka wajib melampirkan Sk keterlambatan dari Kepala Dinas </em></p>
+			</td>
+			<td style="vertical-align:top; width:273.9pt">
+			<p><strong>Akta Kematian </strong></p>
+
+			<ol>
+				<li>Surat Pengantar RT</li>
+				<li>Surat Keterangan Kematian Asli (dari RS, Puskesmas, Kepala Desa)</li>
+				<li>KK asli/fotocopy pihak yang meninggal</li>
+				<li>KK dan KTP pelapor</li>
+				<li>KTP dua orang saksi</li>
+				<li>Surat pernyataan bermaterai 10.000</li>
+			</ol>
+
+			<p>&nbsp;</p>
+
+			<p><strong>Surat Keterangan Tidak Mampu </strong></p>
+
+			<ol>
+				<li>Surat Pengantar RT</li>
+				<li>KK</li>
+				<li>KTP</li>
+			</ol>
+
+			<p>&nbsp;</p>
+
+			<p><strong>Pembuatan/Perpanjang SKCK</strong></p>
+
+			<ol>
+				<li>Surat Pengantar RT</li>
+				<li>KK</li>
+				<li>KTP</li>
+			</ol>
+
+			<p>&nbsp;</p>
+
+			<h2 style="font-style:italic"><span class="marker"><strong>Seluruh Pelayanan </strong></span></h2>
+
+			<h2 style="font-style:italic"><span class="marker"><strong>TIDAK DIPUNGUT BIAYA / GRATIS</strong></span></h2>
+			</td>
+		</tr>
+	</tbody>
+</table>
